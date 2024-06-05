@@ -1,6 +1,6 @@
 This class will help you generate your custom characters and add them to the proper locations required.
 
-[**Here is a link to the class' code.**](https://github.com/kondorriano/BrutalAPI/blob/main/BrutalAPI/Classes/Tools/Character.cs)
+[**Here is a link to the Character code.**](https://github.com/kondorriano/BrutalAPI/blob/main/BrutalAPI/Classes/Tools/Character.cs)
 
 # How to start?
 Just use `Character(string displayName, string id_CH)`
