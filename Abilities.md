@@ -5,3 +5,7 @@ EH!?
 
 [**Here is a link to the Ability code.**](https://github.com/kondorriano/BrutalAPI/blob/main/BrutalAPI/Classes/Tools/Ability.cs)
 
+# How to start?
+Use `Ability(string name, string id)`
+
+Example: `Ability myDreamAbility = new Ability("Coolest punch", "CoolestPunch_A");`
