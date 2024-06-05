@@ -48,6 +48,7 @@ To create your own Intents check [Intents](https://github.com/kondorriano/Brutal
 # Creating a Character Ability
 You will also need to add a Cost to your ability to generate a Character Ability for your beautiful creation.
 * Cost
+  * Default: none
   * Check [Pigments](https://github.com/kondorriano/BrutalAPI/wiki/Pigments) to easily assign colours
   * Example: `myAbility.Cost = new ManaColorSO[]{Pigments.Red, Pigments.Red, Pigments.Purple };`
 Whenever you set up the abilities into your character, the API already takes care of this next step.
@@ -56,4 +57,13 @@ So ignore this step if you just set up the abilities into a Character. This is u
 addToDB to true will add the ability to the Character Ability Database, so it could get randomly selected by other effects.
 
 # Creating an Enemy Ability
-You will need to add an Ability Rarity to your ability to generate an Enemy Ability for your beautiful creation.
+You will need to add an Ability Rarity to your ability to generate an Enemy Ability for your nightmarish monster.
+* Rarity
+ * Default: Common
+ * Check [Rarities](https://github.com/kondorriano/BrutalAPI/wiki/Rarities) to easily assign a rarity
+ * Example: `myAbility.Rarity = Rarity.VeryRare;`
+Whenever you set up the abilities into your enemy, the API already takes care of this next step.
+So ignore this step if you just set up the abilities into an Enemy. This is used for abilities that passives can assign or others:
+`GenerateEnemyAbility(bool addToDB = false)`
+addToDB to true will add the ability to the Enemy Ability Database, so it could get randomly selected by other effects.
+ 
