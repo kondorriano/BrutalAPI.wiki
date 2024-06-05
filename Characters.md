@@ -10,7 +10,7 @@ Example: `Character myCharacter = new Character("Bronzo", "Bronzo_CH");`
 After that fill all the information needed:
 * HealthColor
   * Default: none.
-  * Check [Pigments](...) to easily assign a colour
+  * Check [Pigments](https://github.com/kondorriano/BrutalAPI/wiki/Pigments) to easily assign a colour
 * UnitTypes 
   * Default: none
   * They are now strings! No more enumerations!
@@ -30,14 +30,14 @@ After that fill all the information needed:
   * Set it to false so your character teleports on the overworld when moving.
 * FrontSprite, BackSprite and OverworldSprite 
   * Default: none
-  * Use the [Resource Loader](...) to load Sprites
+  * Use the [Resource Loader](https://github.com/kondorriano/BrutalAPI/wiki/ResourceLoader) to load Sprites
 * DamageSound, DeathSound and DialogueSound 
   * Default: none
   * Check the [Data Sheet](https://docs.google.com/spreadsheets/d/16GpyrFWPDiDpoiVOfefhDSJTr9IycEp83g_J0aMUJW4/edit#gid=0) to see the event names for easier access.
 * Animator 
   * Default: none, **Not required**
   * In case you want to add your custom animations.
-  * Use the [Resource Loader](...) to load your required files
+  * Use the [Resource Loader](https://github.com/kondorriano/BrutalAPI/wiki/ResourceLoader) to load your required files
   * **ADD MORE INFO HERE**
 * ExtraSprites 
   * Default: none, **Not required**
