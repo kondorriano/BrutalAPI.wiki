@@ -1,0 +1,65 @@
+This class will help you generate your custom characters and add them to the proper locations required.
+
+[**Here is a link to the class' code.**](https://github.com/kondorriano/BrutalAPI/blob/main/BrutalAPI/Classes/Tools/Character.cs)
+
+# How to start?
+Just use `Character(string displayName, string id_CH)`
+
+Example: `Character myCharacter = new Character("Bronzo", "Bronzo_CH");`
+
+After that fill all the information needed:
+* HealthColor
+  * Check [Pigments](...) to easily assign a colour
+* UnitTypes
+  * They are now strings! No more enumerations!
+  * Use the function `AddUnitType(string unitType)` to add a single one.
+  * Or use `AddUnitTypes(string[] unitTypes)` to add multiple.
+* UsesBasicAbility
+  * Set it true if you want your character to use the **"Slap"**
+* BasicAbility
+  * It is set to **"Slap"** by default so you can change it if you want to add a different ability.
+  * You can use `SetBasicAbility(CharacterAbility ab)`
+* UsesAllAbilities
+  * Set it true if you want your character to use all of their abilities.
+* MovesOnOverworld
+  * Set it to true so your character does not teleport on the overworld movement.
+* FrontSprite, BackSprite and OverworldSprite
+  * Use the [Resource Loader](...) to load Sprites
+* DamageSound, DeathSound and DialogueSound
+  * Check the [Data Sheet](https://docs.google.com/spreadsheets/d/16GpyrFWPDiDpoiVOfefhDSJTr9IycEp83g_J0aMUJW4/edit#gid=0) to see the event names for easier access.
+* Animator
+  * In case you want to add your custom animations.
+  * Use the [Resource Loader](...) to load your required files
+  * **ADD MORE INFO HERE**
+* ExtraSprites
+  * You can create your custom rules to change your character’s Sprite
+  * **ADD MORE INFO HERE**
+# Adding Level Data
+You can add the Health, and Abilities you want to your character by using: `AddLevelData(int health, Ability[] abilities)`
+# Adding Passives
+Use `AddPassive(BasePassiveAbilitySO passive)` for a single Passive 
+Or use `AddPassives(BasePassiveAbilitySO[]` passives) for multiple Passives
+# Adding Boss Achievement Unlocks
+Setting this up will make your character show the **“Pearls”** of the bosses they have defeated.
+You will need to use:
+`AddFinalBossAchievementData(string bossID, string achievementID)`
+This function requires the ID your Boss has and the ID your achievement has.
+# Character Selection SetUP
+You want your character to be selectable? This is what you need:
+* Use `GenerateMenuCharacter(Sprite unlocked, Sprite locked)` To set up the locked and unlocked sprites. 
+(If your character is always unlocked I suppose you can set whatever to the locked sprite.)
+* Use `SetMenuCharacterAsFullSupport()` To make it a Support character when the BIAS is active
+* Use `SetMenuCharacterAsFullDPS()` To make it a DPS character when the BIAS is active
+You can manually set up **IgnoredAbilitiesForSupportBuilds** and **IgnoredAbilitiesForDPSBuilds** in case you want more control over the BIAS selection
+* MenuCharacterIsSecret
+  * Set it to true to not show until it is unlocked
+* MenuCharacterIgnoreRandom
+  * Set it to true to not let the character be selected on random
+* MenuCharacterTrackData
+  * This is used to give players a hint of the character unlock’s progress
+  * **ADD MORE INFO HERE**
+# The Last step of every Character creation
+You happy with your character?
+Awesome.
+Call `AddCharacter(bool unlockCharacter = false, bool omitOnFoolsBoard = false)` to set up the character to all the proper Data Bases.
+As you can see, you can set **unlockCharacter** to true so it is directly available. And you can also set **omitOnFoolsBoard** to true so it does not appear on Fools shops.
