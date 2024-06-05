@@ -44,6 +44,7 @@ After that fill all the information needed:
   * You can create your custom rules to change your character’s Sprite
   * **ADD MORE INFO HERE**
 # Adding Level Data
+Check [Abilities](...) for more information about how to create them.
 You can add the Health, and Abilities you want to your character by using: `AddLevelData(int health, Ability[] abilities)`
 # Adding Passives
 Use `AddPassive(BasePassiveAbilitySO passive)` for a single Passive 
