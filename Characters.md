@@ -43,17 +43,21 @@ After that fill all the information needed:
   * Default: none, **Not required**
   * You can create your custom rules to change your character’s Sprite
   * **ADD MORE INFO HERE**
+
 # Adding Level Data
-Check [Abilities](...) for more information about how to create them.
+Check [Abilities](https://github.com/kondorriano/BrutalAPI/wiki/Abilities) for more information about how to create them.
 You can add the Health, and Abilities you want to your character by using: `AddLevelData(int health, Ability[] abilities)`
+
 # Adding Passives
 Use `AddPassive(BasePassiveAbilitySO passive)` for a single Passive 
 Or use `AddPassives(BasePassiveAbilitySO[]` passives) for multiple Passives
+
 # Adding Boss Achievement Unlocks
 Setting this up will make your character show the **“Pearls”** of the bosses they have defeated.
 You will need to use:
 `AddFinalBossAchievementData(string bossID, string achievementID)`
 This function requires the ID your Boss has and the ID your achievement has.
+
 # Character Selection SetUP
 You want your character to be selectable? This is what you need:
 * Use `GenerateMenuCharacter(Sprite unlocked, Sprite locked)` To set up the locked and unlocked sprites. 
@@ -68,6 +72,7 @@ You can manually set up **IgnoredAbilitiesForSupportBuilds** and **IgnoredAbilit
 * MenuCharacterTrackData
   * This is used to give players a hint of the character unlock’s progress
   * **ADD MORE INFO HERE**
+
 # The Last step of every Character creation
 You happy with your character?
 Awesome.
