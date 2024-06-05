@@ -1,0 +1,5 @@
+Welcome to the BrutalAPI wiki!
+
+[**Here is a link to access some useful Modding Data**](https://docs.google.com/spreadsheets/d/16GpyrFWPDiDpoiVOfefhDSJTr9IycEp83g_J0aMUJW4/edit?usp=sharing)
+
+This wiki is meant to help modders getting to know what tools the API has to make things easier for mod creation.
