@@ -1,4 +1,5 @@
 You seek the information needed to finalize your Characters and Enemies, eh?
+
 You seek an easy way to create your cool Ability ideas, EH?
 
 YOU WANT TO SEE THE PLAYERS ABOVE AND BELOW WEEP,
