@@ -9,29 +9,38 @@ Example: `Character myCharacter = new Character("Bronzo", "Bronzo_CH");`
 
 After that fill all the information needed:
 * HealthColor
+  * Default: none.
   * Check [Pigments](...) to easily assign a colour
-* UnitTypes
+* UnitTypes 
+  * Default: none
   * They are now strings! No more enumerations!
   * Use the function `AddUnitType(string unitType)` to add a single one.
   * Or use `AddUnitTypes(string[] unitTypes)` to add multiple.
-* UsesBasicAbility
+* UsesBasicAbility 
+  * Default: false
   * Set it true if you want your character to use the **"Slap"**
 * BasicAbility
-  * It is set to **"Slap"** by default so you can change it if you want to add a different ability.
-  * You can use `SetBasicAbility(CharacterAbility ab)`
-* UsesAllAbilities
+  * Default: **"Slap"**
+  * You can use `SetBasicAbility(CharacterAbility ab)` if you want to add a different ability.
+* UsesAllAbilities 
+  * Default: false
   * Set it true if you want your character to use all of their abilities.
-* MovesOnOverworld
-  * Set it to true so your character does not teleport on the overworld movement.
-* FrontSprite, BackSprite and OverworldSprite
+* MovesOnOverworld 
+  * Default: true
+  * Set it to false so your character teleports on the overworld when moving.
+* FrontSprite, BackSprite and OverworldSprite 
+  * Default: none
   * Use the [Resource Loader](...) to load Sprites
-* DamageSound, DeathSound and DialogueSound
+* DamageSound, DeathSound and DialogueSound 
+  * Default: none
   * Check the [Data Sheet](https://docs.google.com/spreadsheets/d/16GpyrFWPDiDpoiVOfefhDSJTr9IycEp83g_J0aMUJW4/edit#gid=0) to see the event names for easier access.
-* Animator
+* Animator 
+  * Default: none, **Not required**
   * In case you want to add your custom animations.
   * Use the [Resource Loader](...) to load your required files
   * **ADD MORE INFO HERE**
-* ExtraSprites
+* ExtraSprites 
+  * Default: none, **Not required**
   * You can create your custom rules to change your character’s Sprite
   * **ADD MORE INFO HERE**
 # Adding Level Data
