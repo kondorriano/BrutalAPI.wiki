@@ -7,7 +7,7 @@ To do that, [here is a useful Unity Project](https://github.com/kondorriano/Brut
 # How to start?
 Use `Enemy(string displayName, string id_EN)`
 
-Example: `Enemy myEnemy = new Enemy ("Evil Nowak", "EvilNowak_EN");`
+Example: `Enemy myEnemy = new Enemy("Evil Nowak", "EvilNowak_EN");`
 
 And then start filling the information required:
 * Health
