@@ -15,7 +15,7 @@ And then start filling the information required:
   * Change it to make your enemy resist more slaps.
 * HealthColor
   * Default: none.
-  * Check [Pigments](...) to easily assign a colour
+  * Check [Pigments](https://github.com/kondorriano/BrutalAPI/wiki/Pigments) to easily assign a colour
 * Size
   * Default: 1
   * Change it to between 1 to 5 to make your enemy occupy more slots.
@@ -34,10 +34,10 @@ And then start filling the information required:
 * Priority
   * Default: Normal
   * Do you want your enemy to attack before others? You can increase their priority values changing this variable.
-  * Check [Priorities](...) to easily assign a different priority
+  * Check [Priorities](https://github.com/kondorriano/BrutalAPI/wiki/Priorities) to easily assign a different priority
 * CombatSprite, OverworldAliveSpriteand OverworldDeadSprite
   * Default: none
-  * Use the [Resource Loader](...) to load Sprites
+  * Use the [Resource Loader](https://github.com/kondorriano/BrutalAPI/wiki/ResourceLoader) to load Sprites
 * DamageSound and DeathSound
   * Default: none
   * Check the [Data Sheet](https://docs.google.com/spreadsheets/d/16GpyrFWPDiDpoiVOfefhDSJTr9IycEp83g_J0aMUJW4/edit#gid=0) to see the event names for easier access.
@@ -49,7 +49,7 @@ Or use `AddPassives(BasePassiveAbilitySO[]` passives) for multiple Passives
 # Setting up your Enemy 3D Asset
 Enemies require a Unity "prefab" to work, and those ones are created directly using Unity. [Check this Unity Project](https://github.com/kondorriano/BrutalModchestra) where all the 3D Asset templates will be ready to use.
 You will need to create your 3D Asset on Unity, generate an Asset Bundle and load it from your Mod's code.
-To load your Asset Bundle you can use `LoadAssetBundle(string bundlePath)` from the [Resource Loader](...). (Your Asset Bundle just needs to be loaded once!)
+To load your Asset Bundle you can use `LoadAssetBundle(string bundlePath)` from the [Resource Loader](https://github.com/kondorriano/BrutalAPI/wiki/ResourceLoader). (Your Asset Bundle just needs to be loaded once!)
 Once you have your Asset Bundle, you can use the Enemy function `PrepareEnemyPrefab(string prefabBundlePath, AssetBundle fileBundle)` to prepare your 3D Asset!
 
 # Special Enemy Enter and Exit Effects
