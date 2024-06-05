@@ -22,7 +22,7 @@ And then start filling the information required:
 * Abilities
   * Default: none
   * Just set this variable up and the API should do the rest: `myEnemy.Abilities = new Ability[] { ability1, ability2, ability3};`
-  * Check [Abilities](...) for more information about how to create them.
+  * Check [Abilities](https://github.com/kondorriano/BrutalAPI/wiki/Abilities) for more information about how to create them.
 * AbilitySelector
   * Default: Selection by Rarity
   * You can change how your enemy selects its abilities by creating your own class, but normally this is left on default.
