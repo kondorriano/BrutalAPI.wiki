@@ -63,7 +63,7 @@ addToDB to true will add the ability to the Character Ability Database, so it co
 You will need to add an Ability Rarity to your ability to generate an Enemy Ability for your nightmarish monster.
 * Rarity
  * Default: Common
- * Check [Rarities](https://github.com/kondorriano/BrutalAPI/wiki/Rarities) to easily assign a rarity
+ * Check [Ability Rarities](https://github.com/kondorriano/BrutalAPI/wiki/Ability-Rarities) to easily assign a rarity
  * Example: `myAbility.Rarity = Rarity.VeryRare;`
 Whenever you set up the abilities into your enemy, the API already takes care of this next step.
 So ignore this step if you just set up the abilities into an Enemy. This is used for abilities that passives can assign or others:
