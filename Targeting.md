@@ -60,3 +60,39 @@ And finally, whenever you try to select you own Slot, the Targeting only gives y
 
 ### Targeting By Unit Side
 Ok, that was nice, but it is not useful if you want to target all possible Units in combat or similar.
+This type of Targeting takes care of targeting groups of units. Here are all the options:
+
+`Targeting.Unit_AllAllies;`
+`Targeting.Unit_AllAllySlots;`
+`Targeting.Unit_OtherAllies;`
+`Targeting.Unit_OtherAlliesSlots;`
+`Targeting.Unit_AllOpponents;`
+`Targeting.Unit_AllOpponentSlots;`
+
+### Targeting All Units
+Just in case, you evil modders want to target everything on the field here is this option:
+
+`Targeting.AllUnits;`
+
+### Generic Targeting
+You want more? Here is the option to target slots dependant on the combat field. You can make abilities always target the middle positions, for example.
+We don't use them as much in game so there are only these two In-Game options:
+
+`Targeting.Generic_Ally_Middle;`
+`Targeting.Generic_Opponent_Middle;`
+
+Although at the end of this page you have functions to create your own!
+
+### Big Unit Targeting
+So. Roids has an ability to punch the Front Opponent on the Right and another to punch Front-Left. You cannot do this kind of targeting with the other options. Here is where you will be able to manage that
+`Targeting.BigEnemy_Front_Offset_0;` (Front-First slot from the left) (Front-Left for Roids) 
+`Targeting.BigEnemy_Front_Offset_1;` (Front-Second slot from the left) (Front-Right for Roids; but would be Front-Center for Mobius, for example)
+`Targeting.BigEnemy_Front_Offset_0and2;` (Front-First and Front-Third from the left) (Front-Left and Front-Right for Xiphactinus) 
+
+### Creating your own Targeting options
+Not all the possible target options are listed above, only the ones used In-Game. So if you want to create new ones here is how:
+
+* Use `Targeting.GenerateSlotTarget(int[] slots, bool targetAllies = false, bool getAllSelfSlots = false);` for the "Targeting By Slot Index" type.
+ * "slots" are the position you want to target relative to the Unit that uses the ability. 0 is yourself or Front, 1 is right, -1 is left, etc
+ * "targetAllies" to target your own team or the opposing
+ * "getAllSelfSlots" in case you are targeting yourself and want to target all your slots. Good for Field effects.
