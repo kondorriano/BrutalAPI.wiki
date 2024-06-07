@@ -36,3 +36,33 @@ Use `EffectInfo myEffectInfo = Effects.GenerateEffect(EffectSO effect, int entry
 * **target** is where your effect will be targeting into
    * Check [Targeting](https://github.com/kondorriano/BrutalAPI/wiki/Targeting)
 * **condition** is an extra option to make your effect trigger depending on a condition
+   * Keep reading for condition options!
+
+# Effect Conditions
+There are a lot, and you can even create your own.
+I won't write much, as each function has some explanation.
+
+But Here is the function list:
+`PercentageEffectCondition myCondition = ChanceCondition(int chance);`
+
+`PercentageByEnemyAmountEffectCondition myCondition = ChancePerEnemyCondition(int chance);`
+
+`PreviousEffectCondition myCondition = CheckPreviousEffectCondition(bool previousWasSuccessful, int previousLocationDistance);`
+
+`MultiPreviousEffectCondition myCondition = CheckMultiplePreviousEffectsCondition(bool[] previousWasSuccessful, int[] previousLocationDistance);`
+
+`HasItemEffectCondition myCondition = CheckCasterHasItemCondition(bool trueIfHasItem);`
+
+`HasCurrencyEffectCondition myCondition = CheckPlayerHasCurrencyCondition(bool trueIfHasCurrency);`
+
+`GameBoolDataEffectCondition myCondition = CheckGameBoolDataCondition(bool passIfTrue, string dataID);`
+
+`DateCheckEffectCondition myCondition = CheckDateCondition(bool usesHour, int hour, bool usesMinute, int minute);`
+
+
+# Extra helpers
+Are you as lazy as me and want to copy other people's work to make your own faster?
+No good that you cannot reuse other EffectInfo s without breaiking the game.
+BUT! You can copy other EffectInfo s so you can modify them a bit and make them your own.
+
+Use  `EffectInfo myCopy = CopyEffect(EffectInfo data);`
