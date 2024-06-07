@@ -27,7 +27,7 @@ And then start filling the information required:
 * Visuals
   * Default: none
   * The animation your ability plays when used.
-  * Check [Priorities](https://github.com/kondorriano/BrutalAPI/wiki/Visuals) to easily assign a visual.
+  * Check [Visuals](https://github.com/kondorriano/BrutalAPI/wiki/Visuals) to easily assign a visual.
 * AnimationTarget
   * Default: none
   * This is the location where your ability animation will play.
