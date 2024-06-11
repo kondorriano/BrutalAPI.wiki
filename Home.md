@@ -24,6 +24,11 @@ This wiki is meant to help modders getting to know what tools the API has to mak
 
 [Portals](https://github.com/kondorriano/BrutalAPI/wiki/Portals)
 
+##### Achievement Stuff:
+[Achievements](https://github.com/kondorriano/BrutalAPI/wiki/Achievements)
+
+[Unlocks](https://github.com/kondorriano/BrutalAPI/wiki/Unlocks)
+
 ##### Misc Stuff:
 [Targeting](https://github.com/kondorriano/BrutalAPI/wiki/Targeting)
 
