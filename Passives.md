@@ -10,6 +10,8 @@ Then, you can access the In-Game Skittish to as a helper `Passives.Skittish;`, c
 There are lots of Passives classes and you can also create your own.
 
 # Adding your passives into the Pool
+You don't need to do this, but would help other modders access your custom passives easier!
+
 Use `Passives.AddCustomPassiveToPool(BasePassiveAbilitySO passive);` to add it. YOU NEED TO GIVE IT AN ID.
 To give your passive an ID do it like this: `myPassive.name = "myCoolIDName";`
 
