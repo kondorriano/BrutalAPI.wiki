@@ -15,19 +15,44 @@ This wiki is meant to help modders getting to know what tools the API has to mak
 
 [Effects](https://github.com/kondorriano/BrutalAPI/wiki/Effects)
 
+Items
+
 [Passives](https://github.com/kondorriano/BrutalAPI/wiki/Passives)
+
+Status and Field Effects
 
 [Pigments](https://github.com/kondorriano/BrutalAPI/wiki/Pigments)
 
-##### Zone Stuff:
+##### Overworld Stuff:
 [Enemy Encounters](https://github.com/kondorriano/BrutalAPI/wiki/Enemy-Encounters)
 
 [Portals](https://github.com/kondorriano/BrutalAPI/wiki/Portals)
 
+Rooms
+
+VS Boss Animations
+
 ##### Achievement Stuff:
 [Achievements](https://github.com/kondorriano/BrutalAPI/wiki/Achievements)
 
-[Unlocks](https://github.com/kondorriano/BrutalAPI/wiki/Unlocks)
+Unlocks
+
+##### Dialogues and Localisation Stuff:
+
+Localisation
+
+Dialogues
+
+Game Over Dialogues
+
+##### Other Cool Stuff:
+Your Mod Description
+
+SFX and Music
+
+Glossary
+
+Tutorials
 
 ##### Misc Stuff:
 [Targeting](https://github.com/kondorriano/BrutalAPI/wiki/Targeting)
@@ -37,6 +62,12 @@ This wiki is meant to help modders getting to know what tools the API has to mak
 [Ability Rarities](https://github.com/kondorriano/BrutalAPI/wiki/Ability-Rarities)
 
 [Enemy and Ability Priorities](https://github.com/kondorriano/BrutalAPI/wiki/Priorities)
+
+Intents
+
+Unit Store Data
+
+Combat Sounds and Colours
 
 ##### Tools:
 [Resource Loader](https://github.com/kondorriano/BrutalAPI/wiki/Resource-Loader)
