@@ -11,7 +11,7 @@ There are lots of Passives classes and you can also create your own.
 
 # Adding your passives into the Pool
 Use `Passives.AddCustomPassiveToPool(BasePassiveAbilitySO passive);` to add it. YOU NEED TO GIVE IT AN ID.
-To give your passive an ID do it like this: myPassive.name = "myCoolIDName";
+To give your passive an ID do it like this: `myPassive.name = "myCoolIDName";`
 
 Then, other modder will be able to load that passive using: `Passives.GetCustomPassive(string passiveID);`
 
