@@ -9,6 +9,12 @@ Start with `PerformEffectPassiveAbility myPassive = ScriptableObject.CreateInsta
 Then, you can access the In-Game Skittish to as a helper `Passives.Skittish;`, copy the data it uses and expand on it.
 There are lots of Passives classes and you can also create your own.
 
+# Adding your passives into the Pool
+Use `Passives.AddCustomPassiveToPool(BasePassiveAbilitySO passive);` to add it. YOU NEED TO GIVE IT AN ID.
+To give your passive an ID do it like this: myPassive.name = "myCoolIDName";
+
+Then, other modder will be able to load that passive using: `Passives.GetCustomPassive(string passiveID);`
+
 # Easy In-Game Passive Access
 As these 3 passives depend on each enemy, I just give you access to 1 example of each:
 
