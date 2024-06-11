@@ -3,7 +3,7 @@ Will help on adding the data for your custom Achievements.
 # How to start?
 Just use `Achievement(string displayName, string description, Sprite unlockSprite, string id_ACH)`
 
-Example: `Achievement myAchievement = new Achievement("Fish Tamer", "Pat every fish in the game.", myAchievementSprite, "FishTamer_ACH");`
+Example: `Achievement myAchievement = new Achievement("Fish Tamer", "Pet every fish in the game.", myAchievementSprite, "FishTamer_ACH");`
 
 After that fill all the information needed:
 * SpecialLockedSprite
