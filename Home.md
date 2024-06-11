@@ -6,7 +6,7 @@ Welcome to the BrutalAPI wiki!
 This wiki is meant to help modders getting to know what tools the API has to make things easier for mod creation.
 
 ### Table of Contents:
-##### Table of Contents:
+##### Main Stuff:
 [Characters](https://github.com/kondorriano/BrutalAPI/wiki/Characters)
 
 [Enemies](https://github.com/kondorriano/BrutalAPI/wiki/Enemies)
@@ -15,6 +15,23 @@ This wiki is meant to help modders getting to know what tools the API has to mak
 
 [Effects](https://github.com/kondorriano/BrutalAPI/wiki/Effects)
 
+[Passives](https://github.com/kondorriano/BrutalAPI/wiki/Passives)
 
+[Pigments](https://github.com/kondorriano/BrutalAPI/wiki/Pigments)
+
+##### Zone Stuff:
 [Enemy Encounters](https://github.com/kondorriano/BrutalAPI/wiki/Enemy-Encounters)
 
+[Portals](https://github.com/kondorriano/BrutalAPI/wiki/Portals)
+
+##### Misc Stuff:
+[Targeting](https://github.com/kondorriano/BrutalAPI/wiki/Targeting)
+
+[Visuals](https://github.com/kondorriano/BrutalAPI/wiki/Visuals)
+
+[Ability Rarities](https://github.com/kondorriano/BrutalAPI/wiki/Ability-Rarities)
+
+[Enemy and Ability Priorities](https://github.com/kondorriano/BrutalAPI/wiki/Priorities)
+
+##### Tools:
+[Resource Loader](https://github.com/kondorriano/BrutalAPI/wiki/Resource-Loader)
