@@ -20,6 +20,7 @@ This is what every mod should start with:
 `myModInfo.Icon = Pigments.Green.manaSprite;`
 
 `if(!myModInfo.CanILoadTheMod)`
+
     `return;`
 
 ### Table of Contents:
