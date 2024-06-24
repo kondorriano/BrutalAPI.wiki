@@ -14,7 +14,7 @@ This is what every mod should start with:
     myModInfo.ShowIconOnMainMenu = true;
     myModInfo.Icon = Pigments.Green.manaSprite;
     if(!myModInfo.CanILoadTheMod)
-    return;
+        return;
 
 ### Table of Contents:
 ##### Main Stuff:
