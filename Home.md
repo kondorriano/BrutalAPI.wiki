@@ -5,17 +5,6 @@ Welcome to the BrutalAPI wiki!
 
 This wiki is meant to help modders getting to know what tools the API has to make things easier for mod creation.
 
-This is what every mod should start with:
-
-    IModInformation myModInfo = ModConfiguration.PrepareAndAddMyModInformation("MyModID");
-    myModInfo.DisplayName = "Cool Mod";
-    myModInfo.Description = "This mod does cool things";
-    myModInfo.Credits = "Made by me";
-    myModInfo.ShowIconOnMainMenu = true;
-    myModInfo.Icon = Pigments.Green.manaSprite;
-    if(!myModInfo.CanILoadTheMod)
-        return;
-
 ### Table of Contents:
 ##### Main Stuff:
 [Characters](https://github.com/kondorriano/BrutalAPI/wiki/Characters)
